@@ -18,7 +18,7 @@ staging URL and node bindings for a specific design. Fill in `pages.json`: page 
 
 **Plugins → Development → Import plugin from manifest…** → `plugin/manifest.json`.
 Needs edit access to the file (or a copy in your drafts). Works in Desktop and in the
-browser — see [plugin.md](plugin) for the HTTPS note.
+browser — see [plugin.md](Figma-plugin) for the HTTPS note.
 
 Select the frame(s) → run **pixel-guard** → **Export snapshot** (or **Export whole
 project**). Result: `snapshots/<frame>.json`.
@@ -43,4 +43,4 @@ matches, what differs and what is missing; the same report lands in
 Quick start button: `./start.sh` brings up the server and opens Figma on the design.
 Only **live mode** in the plugin has to be enabled by hand, once per session.
 
-Next: [panel.md](panel) · [cli.md](cli) · [comparison.md](comparison)
+Next: [panel.md](Extension-panel) · [cli.md](CLI) · [comparison.md](How-the-comparison-works)

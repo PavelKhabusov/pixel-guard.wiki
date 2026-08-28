@@ -38,7 +38,7 @@ through a queue (3 parallel by default, `PG_RENDER_PARALLEL`); `exportAsync` has
 timeout — a node with an image fill Figma has not loaded yet hangs, scroll to it on the
 canvas and retry.
 
-`npm run shots` renders **every bound block** for the PNG overlay mode — see [cli.md](cli).
+`npm run shots` renders **every bound block** for the PNG overlay mode — see [cli.md](CLI).
 
 ## Node id
 
