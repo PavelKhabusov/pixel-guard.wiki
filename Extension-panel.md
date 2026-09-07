@@ -18,6 +18,18 @@ pixel. `tablet` / `phone` do the same. `auto` is the fourth mode: no emulation, 
 design is picked by the window width and blocks get scaled. The choice is remembered;
 emulation is removed when the panel closes.
 
+## Page position
+
+Under **desktop / tablet / phone** a second row — **left / center / right** — says where the
+narrowed page sits in the tab (CDP always pins it to the left edge; the side panel's width
+is taken into account). Around the page the extension paints its own dark ground, like
+DevTools, while the page keeps its own background. Center/right switch the phone
+emulation to a desktop-style layout viewport (`mobile:false`, scrollbars hidden):
+with `mobile:true` Chrome would widen the layout viewport to the shifted content and every
+fixed bar would span the whole tab. Fixed elements are shifted with a transform composed
+with their own one, so `left:50%; translateX(-50%)` headers stay centred. The choice is
+remembered.
+
 ## Overlay design
 
 Three modes:
